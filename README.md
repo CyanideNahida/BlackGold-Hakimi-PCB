@@ -3,7 +3,9 @@
 > **纯粹黑金三阶物理材质 PCB 艺术板（零丝印 · 零钻孔 · 零彩印）**  
 > **Pure Black-Soldermask, 35 μm Copper-Relief & ENIG Gold PCB Art Plaque (Zero Silkscreen · Zero Drills)**
 
-![BlackGold Hakimi Dual-Side Preview](images/hero_preview.png)
+![BlackGold Hakimi Dual-Side Preview](images/studio_dual.png)
+
+> **姊妹收藏版已开源**：同尺寸 `99.57 × 66.42 mm` 黑金工艺对卡 **[Codex Reset Card PCB](https://github.com/CyanideNahida/Codex-Reset-Card-PCB)** 现已同步发布，文末附 1:1 实寸双卡合影。
 
 ---
 
@@ -43,9 +45,29 @@
 
 ---
 
-## 细节微距 / Macro Details
+## 斜光 35 μm 暗铜微浮雕实景仿真 / Oblique 35 μm Copper-Relief Showcase
+
+在低角度侧光下，被黑色阻焊覆盖的 1 oz（35 μm）同心星轨波纹与背面四角隐藏猫爪彩蛋会呈现出细腻的暗金浮雕质感：
+
+![BlackGold Hakimi Obverse Oblique Relief](images/oblique_front.png)
+
+![BlackGold Hakimi Reverse Oblique Relief](images/oblique_back.png)
+
+---
+
+## 平面全景与细节微距 / Flat Overview & Macro Details
+
+![BlackGold Hakimi Flat Preview](images/hero_preview.png)
 
 ![Macro Detail Inspection](images/detail_macro.png)
+
+---
+
+## 黑金收藏板姊妹套装 / BlackGold Collector Series Duo
+
+本作与同尺寸 `99.57 × 66.42 mm` 姊妹作 **[Codex Reset Card PCB](https://github.com/CyanideNahida/Codex-Reset-Card-PCB)** 共用统一的三阶黑金工艺语言，可成对装裱或并排摆放收藏：
+
+![BlackGold Collector Series 1:1 Scale Duo](images/series_duo.png)
 
 ---
 
@@ -93,9 +115,13 @@ BlackGold-Hakimi-PCB/
 ├── hardware/
 │   └── ProPrj_BlackGold_Hakimi.epro2   # 嘉立创 EDA 专业版最终定稿工程
 ├── images/
-│   ├── hero_preview.png                # 双面 35μm 高度场仿真渲染主图
+│   ├── studio_dual.png                 # 暗色石材影棚双面主渲染图
+│   ├── oblique_front.png               # 正面 45° 斜光 35μm 同心波纹浮雕图
+│   ├── oblique_back.png                # 背面 45° 斜光生态图标与隐藏猫爪浮雕图
+│   ├── hero_preview.png                # 双面平面全景对照渲染图
 │   ├── material_breakdown.png          # 三阶物理材质分层拆解图
-│   └── detail_macro.png                # 正反关键细节微距放大图
+│   ├── detail_macro.png                # 正反关键细节微距放大图
+│   └── series_duo.png                  # 与 Codex Reset Card 1:1 姊妹套装合影
 ├── LICENSE                             # CC BY-NC-SA 4.0 禁止商用开源协议
 └── README.md
 ```
