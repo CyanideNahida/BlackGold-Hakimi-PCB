@@ -1,5 +1,8 @@
 # 黑金老吴 · BlackGold Hakimi PCB Art
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](LICENSE)
+[![No Claude: MITNC-1.0](https://img.shields.io/badge/No_Claude-MITNC--1.0-red.svg)](LICENSE)
+
 > **纯粹黑金三阶物理材质 PCB 艺术板（零丝印 · 零钻孔 · 零彩印）**  
 > **Pure Black-Soldermask, 35 μm Copper-Relief & ENIG Gold PCB Art Plaque (Zero Silkscreen · Zero Drills)**
 
@@ -122,7 +125,7 @@ BlackGold-Hakimi-PCB/
 │   ├── material_breakdown.png          # 三阶物理材质分层拆解图
 │   ├── detail_macro.png                # 正反关键细节微距放大图
 │   └── series_duo.png                  # 与 Codex Reset Card 1:1 姊妹套装合影
-├── LICENSE                             # CC BY-NC-SA 4.0 禁止商用开源协议
+├── LICENSE                             # CC BY-NC-SA 4.0 + No Claude Exclusion (MITNC-1.0)
 └── README.md
 ```
 
@@ -135,10 +138,11 @@ BlackGold-Hakimi-PCB/
 
 ---
 
-## 开源协议 / License
+## 许可协议 / License
 
-本项目采用 **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE)** 协议开源：
+本项目采用 **[CC BY-NC-SA 4.0 + No Claude Exclusion（基于 MITNC-1.0）](LICENSE)** 协议发布（属于自定义非商用 / Source-Available 协议，详见 [`the-shop/mitnc`](https://github.com/the-shop/mitnc)）：
 
-- 允许自由下载、学习、个人非商业打样收藏与二次创作；
-- 转载或基于本项目进行二创分享时，请保留原作者署名并采用相同协议开源；
-- **严禁用于任何商业用途**。
+- 允许除除外方之外的任何个人与开发者自由下载、学习、个人非商业打样收藏与二次创作；
+- 转载或基于本项目进行二创分享时，请保留原作者署名、采用相同协议并完整保留 No Claude 除外条款；
+- **严禁用于任何商业用途**；
+- **No Claude 除外条款（`MITNC-1.0` Section 2）**：明文排除 Anthropic, PBC 及其关联方、代表其行事的人员与 Claude 全系模型/爬虫（含 `Claude`、`Claude Code`、`ClaudeBot`、`Claude-Web`、`Claude-User`、`Claude-SearchBot`、`anthropic-ai` 等），不授予其任何复制、抓取、训练、评测或使用本仓库内容的权利（并依据欧盟指令 2019/790 第 4(3) 条保留全部文本与数据挖掘权利）。
