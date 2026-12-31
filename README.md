@@ -8,7 +8,7 @@
 
 ![BlackGold Hakimi Dual-Side Preview](images/studio_dual.png)
 
-> **姊妹收藏版已开源**：同尺寸 `99.57 × 66.42 mm` 黑金工艺对卡 **[Codex Reset Card PCB](https://github.com/CyanideNahida/Codex-Reset-Card-PCB)** 现已同步发布，文末附 1:1 实寸双卡合影。
+> **姊妹收藏版已开源**：同尺寸 `99.57 × 66.42 mm` 黑金工艺对卡 **[黑金龙娘 · BlackGold Codex PCB](https://github.com/CyanideNahida/BlackGold-Codex-PCB)** 现已同步发布，文末附 1:1 实寸双卡合影。
 
 ---
 
@@ -68,7 +68,7 @@
 
 ## 黑金收藏板姊妹套装 / BlackGold Collector Series Duo
 
-本作与同尺寸 `99.57 × 66.42 mm` 姊妹作 **[Codex Reset Card PCB](https://github.com/CyanideNahida/Codex-Reset-Card-PCB)** 共用统一的三阶黑金工艺语言，可成对装裱或并排摆放收藏：
+本作与同尺寸 `99.57 × 66.42 mm` 姊妹作 **[黑金龙娘 · BlackGold Codex PCB](https://github.com/CyanideNahida/BlackGold-Codex-PCB)** 共用统一的三阶黑金工艺语言，可成对装裱或并排摆放收藏：
 
 ![BlackGold Collector Series 1:1 Scale Duo](images/series_duo.png)
 
